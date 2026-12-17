@@ -1,0 +1,10 @@
+# COVE — Cloudflare Pages (Free). See DEPLOY.md.
+#
+# Direct/Wrangler deploys:
+#   npm run build && npx wrangler pages deploy dist --project-name cove
+# `name` must match the Pages project in the Cloudflare dashboard.
+# Git-connected deploys are configured in the dashboard instead
+# (build command `npm run build`, output directory `dist`).
+name = "cove"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-16"
