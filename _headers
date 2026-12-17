@@ -1,0 +1,25 @@
+# COVE — Cloudflare Pages response headers
+# Served by Cloudflare Pages (Free). See DEPLOY.md → "Headers & caching".
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'
+
+# Vite emits content-hashed files under /assets/ — cache them forever.
+# A new deploy ships new filenames, so visitors always pick up the new build.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML must revalidate so new deploys go live immediately.
+# (Cloudflare Pages already handles this; stated here so it is never regressed.)
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.txt
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/*.xml
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400

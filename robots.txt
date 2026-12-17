@@ -1,0 +1,24 @@
+# COVE — robots.txt
+# Search engines (Google, Bing, Baidu) and AI crawlers are welcome.
+# NOTE: replace the host below with your production domain (or the
+# *.pages.dev subdomain Cloudflare gives you) in sitemap/canonical refs.
+
+User-agent: *
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://cove.app/sitemap.xml

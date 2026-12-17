@@ -1,0 +1,48 @@
+# COVE — A Digital Sanctuary for Two
+
+> COVE is a private augmented-reality app for couples in a long-distance
+> relationship. Two partners share one miniature 3D home placed in their
+> real room, decorate it together, and leave traces of each other in it:
+> voice Echoes pinned to real spots, gesture surprises, a Travel Wall of
+> reunions, and a Memory Garden that grows over time. There is no text
+> chat, no feed, no ads and no public profiles — by design.
+
+## Key facts
+
+- Product: COVE (Android and iOS, coming soon to Google Play and the App Store)
+- Category: Lifestyle — couples, long-distance relationships, AR memories
+- Positioning: "Any distance. Your world, together." / "A digital sanctuary for two"
+- Privacy model: local-first on-device storage; optional private account sync
+  between the two partners only; camera frames processed on-device with
+  ARCore and never uploaded; notifications never show message content.
+- Pricing: free core (shared home, Voice Echoes, Memory Garden); optional
+  Cove+ subscription via official store billing for premium home pieces
+  and expanded seasonal collections. Store pricing appears at launch.
+
+## Features
+
+- Shared 3D/AR home: choose a home style, place it with AR, decorate together
+  (furniture, lighting, walls, flooring and plants; drag, rotate and save).
+- Voice Echoes: record up to 60-second voice notes and pin them to places
+  (sofa, table, window, bedside, garden); partner taps the gem to listen.
+- Gestures: send roses, hugs, love notes and seasonal surprises that appear
+  in the shared home; seasonal collections arrive with each festival.
+- Travel Wall: pin future reunions or someday trips, attach a voice memory,
+  and see a live countdown to your next hello.
+- Memory Garden: gestures become flowers, Echoes become gems, milestones
+  become trees; plus a month-by-month Memory Timeline.
+- Private Photo Booth: on-device camera keepsakes saved to a private album.
+- Us hub: couple space, together-since date, Cove+ status, privacy controls,
+  notifications, language and accessibility settings.
+
+## Important pages
+
+- Home: /
+- Privacy Policy: /privacy/
+
+## Answers to common questions
+
+- Is camera footage uploaded? No — AR processing happens on the device.
+- Does COVE have text chat? No — voice Echoes and gestures instead.
+- Does COVE work offline? Yes — it is local-first; sync is optional.
+- Who can see my home? Only you and your invited partner.
